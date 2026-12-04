@@ -13,6 +13,7 @@ Designed in Seattle, forged in Puget Sound.
 <html lang="en-US">
 
 <head>
+    <meta name="color-scheme" content="light dark">
     <!-- Content security policy: start -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://*.clarity.ms https://c.bing.com; script-src 'sha256-YBx9ZuBJ8v5hQTZ2N32o/igYsB4ZlusjA5BIzTayqjs=' 'sha256-ypxjcmIGix5eUDzUQpHlN75/ABmOBAOKkWxQ8q783To=' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.clarity.ms https://c.bing.com; connect-src 'self' https://*.clarity.ms https://c.bing.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'">
     <!-- Content security policy: end -->
@@ -37,6 +38,9 @@ Designed in Seattle, forged in Puget Sound.
         })(window, document, "clarity", "script", "jk0a2nru7l");
     </script>
     <style type="text/css">
+        :root {
+            color-scheme: light dark;
+        }
         /* Shared base styles: start */
         .center {
             /* Off white to reduce eye strain. */
@@ -55,8 +59,9 @@ Designed in Seattle, forged in Puget Sound.
         }
 
         main>article>p>a {
-            text-decoration: none;
-            border-bottom: 1px solid #2A2A2A;
+            text-decoration: underline solid #2A2A2A;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 0.125em;
         }
 
         .underline {
@@ -189,8 +194,9 @@ Designed in Seattle, forged in Puget Sound.
             }
 
             main>article>p>a {
-                text-decoration: none;
-                border-bottom: 1px solid #4db2ff;
+                text-decoration: underline solid #4db2ff;
+                text-decoration-thickness: 1px;
+                text-underline-offset: 0.125em;
             }
 
             a:link,
